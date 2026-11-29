@@ -1,10 +1,8 @@
-#  Quote Generator App
+# Quote Generator App
 
 A simple and clean Flutter app that shows a random inspirational quote every time you open it or tap a button.
 
-Built as **Task 2** of the **CodeAlpha App Development Internship**.
-
-##  Features
+## Features
 
 - Animated splash screen (zoom, fade and slide animations)
 - Shows a random quote every time the app opens
@@ -13,13 +11,13 @@ Built as **Task 2** of the **CodeAlpha App Development Internship**.
 - Clean and minimal UI with one consistent purple theme
 - Works completely offline (no internet or permissions needed)
 
-##  Tech Stack
+## Tech Stack
 
 - **Framework:** Flutter
 - **Language:** Dart
 - **Dependencies:** None (only built-in Flutter packages)
 
-##  Project Structure
+## Project Structure
 
 ```
 lib/
@@ -31,16 +29,16 @@ lib/
 └── quotes_data.dart       # List of all quotes
 ```
 
-##  How to Run
+## How to Run
 
 1. Install [Flutter](https://docs.flutter.dev/get-started/install)
 2. Clone this repository:
    ```
-   git clone https://github.com/im-bilalahmed/CodeAlpha_QuoteGenerator.git
+   git clone https://github.com/im-bilalahmed/flutter-quote-generator.git
    ```
 3. Go to the project folder:
    ```
-   cd CodeAlpha_QuoteGenerator
+   cd flutter-quote-generator
    ```
 4. Get the packages:
    ```
@@ -51,7 +49,7 @@ lib/
    flutter run
    ```
 
-##  What I Learned
+## What I Learned
 
 - Building multiple screens and navigating between them
 - Creating animations with `AnimationController` and `Tween`
@@ -59,10 +57,7 @@ lib/
 - Keeping a consistent design with a central theme file
 - Organizing code into separate files
 
-##  Author
+## Author
 
 **Bilal**
 Software Engineering Graduate, AUST
-
----
-*Made during the CodeAlpha Internship*
